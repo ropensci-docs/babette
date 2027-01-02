@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "7e391c211e9f0539d1feb99ff6fc789e6a54068b",
+    "author": "Richel Bilderbeek <richel@richelbilderbeek.nl>",
+    "time": "2026-12-30T21:28:01Z",
+    "files": 9,
+    "merge": false,
+    "message": "Add a Zensical website, with a Requirements page\n\nThe requirements include 100% code coverage.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01HqNMsdJUu7yNEEu6BHP6Wb\n"
+  },
+  "repo": "https://github.com/ropensci/babette",
+  "pkg": "babette",
+  "time": "2027-01-02T15:06:09Z"
+}
